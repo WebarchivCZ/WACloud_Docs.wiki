@@ -1,5 +1,5 @@
 # WACloud: Centralizované rozhraní pro vytěžování velkých dat z webového archivu
-### *Průvodní dokumentace k výsledku typu ověřená technologie *
+*Průvodní dokumentace k výsledku typu ověřená technologie*
 
 
 
