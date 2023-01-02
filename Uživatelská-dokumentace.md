@@ -3,7 +3,7 @@
 Přihlášení je možné pomocí uživatelského jména a hesla na adrese https://www.wacloud.nkp.cz.  
 Na úvodní stránce lze přepnout do anglické jazykové verze nebo si přečíst v sekci FAQ nejčastější dotazy a odpovědi na ně. Po přihlášení se uživatel dostane na první část dotazu.
 
-![Přihlášení](https://github.com/WebarchivCZ/WACloud_Docs/blob/main/dok2.PNG)   
+![Přihlášení](https://github.com/WebarchivCZ/WACloud_Docs/blob/main/dok3.PNG)   
 
 ### STRÁNKA DOTAZU (½)
 Dotaz je rozdělen do dvou částí s vlastním rozhraním. Rozhraní první části dotazu se skládá z několika sekcí. Nahoře je umístěna hlavička aplikace, v levém sloupci se nastavují parametry vyhledávání (Filtry a Nastavení limitů), vpravo pod hlavičkou je umístěno pole dotazu (Dotaz) s Logickými operátory (AND, OR, NOT, levá a pravá závorka), pod nímž je umístěna tabulka sklizní (Sklizně). Pod tabulkou Sklizně je tlačítko Pokračovat, které umožňuje přejít k analytickým dotazům v druhé části dotazu.
