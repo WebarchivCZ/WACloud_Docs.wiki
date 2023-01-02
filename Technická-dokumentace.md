@@ -257,7 +257,7 @@ Jedná se o hlavní datovou tabulku, kde jeden záznam odpovídá jedné sklizen
 - identifikátor sklizně (odkaz na tabulku sklizní)
 4. **title** 		(utf-8 string) 	
 5. **plain-text** 	(utf-8 string) 	
-6. **language **	(utf-8 string) 	
+6. **language**	        (utf-8 string) 	
 7. **sentiment** 	(float uložený jako string) 	
 8. **headlines**	(pole stringů serializované do formátu JSON) 	
 9. **topics** 		(pole stringů serializované do formátu JSON) 	
