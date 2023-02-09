@@ -192,7 +192,7 @@ Instalace nástroje *Anaconda* (virtuální prostředí obsahující programovac
     sudo ./anaconda.sh -b -p /opt/anaconda3
     rm -f ./anaconda.sh
     
-nstalace nástroje ArchiveProcessor z GitHubu a potřebných Python balíků:
+Instalace nástroje ArchiveProcessor z GitHubu a potřebných Python balíků:
 
     cd ~
     git clone https://github.com/WebarchivCZ/WACloud_ArchiveProcessor 
